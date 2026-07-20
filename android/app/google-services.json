@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "226781162810",
+    "firebase_url": "https://malaria-2025-63248-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "malaria-2025-63248",
+    "storage_bucket": "malaria-2025-63248.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226781162810:android:2985de5afe6bfca0ec3403",
+        "android_client_info": {
+          "package_name": "com.example.malaria2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIIUJTzGbISutcyV7gDP2bHYlgASyooac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
