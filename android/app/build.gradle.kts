@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.malaria2025"
+    namespace = "com.example.habitech"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973" 
 
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.malaria2025"
+        applicationId = "com.example.habitech"
         minSdk = flutter.minSdkVersion 
         targetSdk = flutter.targetSdkVersion
         val flutterVersionCode = project.findProperty("flutter.versionCode")?.toString() ?: "1"

@@ -428,7 +428,7 @@ class _MonitoringPageState extends State<MonitoringPage>
               children: [
                 TileLayer(
                   urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-                  userAgentPackageName: 'com.example.malaria2025',
+                  userAgentPackageName: 'com.example.habitech',
                 ),
                 MarkerLayer(markers: historyMarkers),
               ],

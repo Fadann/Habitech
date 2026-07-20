@@ -1,4 +1,4 @@
-package com.example.malaria2025
+package com.example.habitech
 
 import io.flutter.embedding.android.FlutterActivity
 
